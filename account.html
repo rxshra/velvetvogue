@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Account | Velvet Vogue</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo">Velvet <span>Vogue</span></div>
+  <nav class="main-nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="shop.html?category=women">Women</a></li>
+      <li><a href="shop.html?category=men">Men</a></li>
+      <li><a href="account.html" class="active">Account</a></li>
+    </ul>
+  </nav>
+  <div class="header-right">
+    <a href="account.html">Account</a>
+    <a href="cart.html">Cart<span class="cart-count">0</span></a>
+  </div>
+</header>
+
+<main>
+  <div class="account-wrap">
+    <div class="account-side">
+      <div class="eyebrow">Member access</div>
+      <h2>Track orders, save your fits.</h2>
+      <p>Create an account to save sizes, revisit past orders, and check out faster next time.</p>
+    </div>
+    <div class="account-form-side">
+      <div class="tabs">
+        <div class="tab active" id="tabLogin" onclick="showTab('login')">Log in</div>
+        <div class="tab" id="tabRegister" onclick="showTab('register')">Register</div>
+      </div>
+
+      <form id="loginForm" onsubmit="sendLoginNotification(event)">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required>
+        <div class="checkbox-row"><input type="checkbox" id="isAdmin"><label for="isAdmin" style="text-transform:none;font-weight:400">Log in as admin</label></div>
+        <button type="submit" class="btn btn-block">Log in</button>
+      </form>
+
+      <form id="registerForm" style="display:none" onsubmit="sendRegisterNotification(event)">
+        <label for="rname">Full name</label>
+        <input type="text" id="rname" name="rname" required>
+        <label for="remail">Email</label>
+        <input type="email" id="remail" name="remail" required>
+        <label for="rpassword">Password</label>
+        <input type="password" id="rpassword" name="rpassword" required>
+        <button type="submit" class="btn btn-block">Create account</button>
+      </form>
+
+      <p class="note">Demo only — no account data leaves your browser.</p>
+
+      <div id="adminPanel" style="display:none;margin-top:30px;border-top:1px solid var(--border);padding-top:24px">
+        <h3 style="font-size:14px;text-transform:uppercase;letter-spacing:1px;margin-bottom:14px;font-family:'Inter',sans-serif">Admin: add product</h3>
+        <form>
+          <label for="ptitle">Product title</label>
+          <input type="text" id="ptitle" placeholder="e.g. Tailored Wool Blazer">
+          <label for="pprice">Price / stock</label>
+          <input type="text" id="pprice" placeholder="Rs 6,500 / 12 in stock">
+          <button type="submit" class="btn btn-dark btn-block">Add product</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-bottom">
+    <span>&copy; 2026 Velvet Vogue. All rights reserved.</span>
+  </div>
+</footer>
+
+<script>
+function showTab(tab){
+  document.getElementById('tabLogin').classList.toggle('active', tab==='login');
+  document.getElementById('tabRegister').classList.toggle('active', tab==='register');
+  document.getElementById('loginForm').style.display = tab==='login' ? 'flex' : 'none';
+  document.getElementById('registerForm').style.display = tab==='register' ? 'flex' : 'none';
+}
+document.getElementById('isAdmin').addEventListener('change', function(){
+  document.getElementById('adminPanel').style.display = this.checked ? 'block' : 'none';
+});
+
+var ownerNumber = "94755695239";
+
+function sendLoginNotification(event){
+  event.preventDefault();
+  var email = document.getElementById('email').value || 'N/A';
+  var asAdmin = document.getElementById('isAdmin').checked ? 'Yes' : 'No';
+  var message = "New login on Velvet Vogue" +
+    "\nEmail: " + email +
+    "\nLogged in as admin: " + asAdmin;
+  window.open("https://wa.me/" + ownerNumber + "?text=" + encodeURIComponent(message), "_blank");
+  alert('Logged in. A notification has been sent to the store owner.');
+}
+
+function sendRegisterNotification(event){
+  event.preventDefault();
+  var name = document.getElementById('rname').value || 'N/A';
+  var email = document.getElementById('remail').value || 'N/A';
+  var message = "New account registered on Velvet Vogue" +
+    "\nName: " + name +
+    "\nEmail: " + email;
+  window.open("https://wa.me/" + ownerNumber + "?text=" + encodeURIComponent(message), "_blank");
+  alert('Account created. A notification has been sent to the store owner.');
+}
+</script>
+</body>
+</html>

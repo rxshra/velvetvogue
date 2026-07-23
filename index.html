@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Velvet Vogue | Considered Casualwear and Formalwear</title>
+<meta name="description" content="Velvet Vogue - considered casualwear and formalwear for young adults, cut from natural fibres and built to last.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo">Velvet <span>Vogue</span></div>
+  <nav class="main-nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="shop.html?category=women">Women</a></li>
+      <li><a href="shop.html?category=men">Men</a></li>
+      <li><a href="account.html">Account</a></li>
+    </ul>
+  </nav>
+  <div class="header-right">
+    <a href="account.html">Account</a>
+    <a href="cart.html">Cart<span class="cart-count">0</span></a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">New arrivals — Autumn collection</div>
+    <h1>Dress like the <em>quiet hour</em> before dusk.</h1>
+    <p>Velvet Vogue makes considered casualwear and formalwear for people who'd rather be underdressed than overdone. Every piece is built to be worn, not just bought.</p>
+    <div class="hero-btns">
+      <a href="shop.html" class="btn">Shop the collection</a>
+      <a href="#about" class="btn btn-outline">Our story</a>
+    </div>
+  </div>
+</section>
+
+<main>
+  <div class="eyebrow">Shop by category</div>
+  <h2 class="section-title" style="margin:12px 0 4px">Three wardrobes, one point of view.</h2>
+  <p style="color:var(--text-muted);max-width:420px;margin-bottom:10px">From tailored outerwear to everyday knits — filter by who you're dressing today.</p>
+  <div class="cat-grid">
+    <a class="cat-card" href="shop.html?category=women">
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700&q=80" alt="Woman wearing a light blue shirt and black skirt, street style">
+      <div class="overlay"></div>
+      <div class="label"><h3>Women</h3><span>42 pieces</span></div>
+    </a>
+    <a class="cat-card" href="shop.html?category=men">
+      <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?w=700&q=80" alt="Man wearing a black leather jacket, portrait">
+      <div class="overlay"></div>
+      <div class="label"><h3>Men</h3><span>38 pieces</span></div>
+    </a>
+    <a class="cat-card" href="shop.html?category=accessories">
+      <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=700&q=80" alt="Black tote bag hanging on a wooden coat rack">
+      <div class="overlay"></div>
+      <div class="label"><h3>Accessories</h3><span>16 pieces</span></div>
+    </a>
+  </div>
+
+  <div class="section-head" style="margin-top:80px">
+    <h2 class="section-title">Featured pieces</h2>
+    <a href="shop.html" class="btn btn-dark">View all</a>
+  </div>
+  <div class="grid">
+    <a class="card" href="product.html">
+      <div class="img-wrap"><span class="badge">Women</span><img src="https://images.unsplash.com/photo-1551803091-e20673f15770?w=500&q=80" alt="Tailored wool blazer worn by a woman"></div>
+      <div class="card-body"><h3>Tailored Wool Blazer</h3><p class="price">Rs 6,500.00</p><span class="view-link">View product</span></div>
+    </a>
+    <a class="card" href="product.html">
+      <div class="img-wrap"><span class="badge">Men</span><img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=500&q=80" alt="Relaxed linen shirt worn by a man"></div>
+      <div class="card-body"><h3>Relaxed Linen Shirt</h3><p class="price">Rs 2,900.00</p><span class="view-link">View product</span></div>
+    </a>
+    <a class="card" href="product.html">
+      <div class="img-wrap"><span class="badge">Women</span><img src="https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=500&q=80" alt="Pleated midi skirt worn by a woman, street style"></div>
+      <div class="card-body"><h3>Pleated Midi Skirt</h3><p class="price">Rs 3,700.00</p><span class="view-link">View product</span></div>
+    </a>
+    <a class="card" href="product.html">
+      <div class="img-wrap"><span class="badge">Men</span><img src="https://images.unsplash.com/photo-1516826957135-700dedea698c?w=500&q=80" alt="Blue merino wool crewneck sweater"></div>
+      <div class="card-body"><h3>Merino Crewneck</h3><p class="price">Rs 3,250.00</p><span class="view-link">View product</span></div>
+    </a>
+  </div>
+</main>
+
+<section class="newsletter">
+  <div class="newsletter-inner">
+    <div>
+      <h2>Get 10% off your first order.</h2>
+      <p>Join the list for early access to new drops and quiet-hour restocks.</p>
+    </div>
+    <form onsubmit="event.preventDefault(); alert('Subscribed');">
+      <input type="email" placeholder="you@email.com" aria-label="Email address">
+      <button type="submit" class="btn">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="eyebrow">About Velvet Vogue</div>
+  <h2>Started in a spare room, built for slow mornings.</h2>
+  <p>Velvet Vogue was founded by John Finlo to make clothing that feels considered rather than trend-chasing — pieces cut from natural fibres, in a palette drawn from forest and fog, meant to be worn for years rather than a season.</p>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <h5>Velvet Vogue</h5>
+      <p>Considered casualwear and formalwear for young adults who want their clothes to say less and mean more.</p>
+    </div>
+    <div>
+      <h5>Shop</h5>
+      <a href="shop.html?category=women">Women</a>
+      <a href="shop.html?category=men">Men</a>
+      <a href="shop.html?category=accessories">Accessories</a>
+    </div>
+    <div>
+      <h5>Support</h5>
+      <a href="account.html">My Account</a>
+      <a href="cart.html">Cart</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div>
+      <h5>Contact</h5>
+      <p>hello@velvetvogue.example</p>
+      <p>+94 11 234 5678</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 Velvet Vogue. All rights reserved.</span>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tailored Wool Blazer | Velvet Vogue</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo">Velvet <span>Vogue</span></div>
+  <nav class="main-nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html" class="active">Shop</a></li>
+      <li><a href="shop.html?category=women">Women</a></li>
+      <li><a href="shop.html?category=men">Men</a></li>
+      <li><a href="account.html">Account</a></li>
+    </ul>
+  </nav>
+  <div class="header-right">
+    <a href="account.html">Account</a>
+    <a href="cart.html">Cart<span class="cart-count">0</span></a>
+  </div>
+</header>
+
+<main>
+  <div class="product-detail">
+    <img src="https://images.unsplash.com/photo-1551803091-e20673f15770?w=800&q=80" alt="Tailored wool blazer, front view, worn by a model">
+    <div>
+      <div class="eyebrow">Women — Outerwear</div>
+      <h1 class="product-title">Tailored Wool Blazer</h1>
+      <p class="product-price">Rs 6,500.00</p>
+      <p>A structured, versatile blazer cut from a soft wool blend, designed for both casual and formal occasions. Tailored fit with a premium finish, suitable for work, evenings out, or layering over a simple outfit.</p>
+
+      <label for="size" style="display:block;margin-top:20px">Size</label>
+      <div class="size-options" role="group" aria-label="Select size">
+        <button type="button">S</button>
+        <button type="button" class="selected">M</button>
+        <button type="button">L</button>
+        <button type="button">XL</button>
+      </div>
+
+      <button class="btn btn-block" onclick="alert('Added to cart')">Add to cart</button>
+    </div>
+  </div>
+
+  <div class="section-head" style="margin-top:70px">
+    <h2 class="section-title" style="font-size:24px">Related products</h2>
+  </div>
+  <div class="grid">
+    <a class="card" href="product.html">
+      <div class="img-wrap"><span class="badge">Men</span><img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=500&q=80" alt="Relaxed linen shirt"></div>
+      <div class="card-body"><h3>Relaxed Linen Shirt</h3><p class="price">Rs 2,900.00</p></div>
+    </a>
+    <a class="card" href="product.html">
+      <div class="img-wrap"><span class="badge">Women</span><img src="https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=500&q=80" alt="Pleated midi skirt"></div>
+      <div class="card-body"><h3>Pleated Midi Skirt</h3><p class="price">Rs 3,700.00</p></div>
+    </a>
+    <a class="card" href="product.html">
+      <div class="img-wrap"><span class="badge">Men</span><img src="https://images.unsplash.com/photo-1516826957135-700dedea698c?w=500&q=80" alt="Merino wool crewneck sweater"></div>
+      <div class="card-body"><h3>Merino Crewneck</h3><p class="price">Rs 3,250.00</p></div>
+    </a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-bottom">
+    <span>&copy; 2026 Velvet Vogue. All rights reserved.</span>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.size-options button').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    document.querySelectorAll('.size-options button').forEach(function(b){b.classList.remove('selected')});
+    btn.classList.add('selected');
+  });
+});
+</script>
+</body>
+</html>

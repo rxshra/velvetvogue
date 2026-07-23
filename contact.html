@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Velvet Vogue</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo">Velvet <span>Vogue</span></div>
+  <nav class="main-nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="shop.html?category=women">Women</a></li>
+      <li><a href="shop.html?category=men">Men</a></li>
+      <li><a href="account.html">Account</a></li>
+    </ul>
+  </nav>
+  <div class="header-right">
+    <a href="account.html">Account</a>
+    <a href="cart.html">Cart<span class="cart-count">0</span></a>
+  </div>
+</header>
+
+<main>
+  <div class="eyebrow">We're here to help</div>
+  <h1 class="section-title" style="margin:10px 0 30px">Get in touch</h1>
+  <form onsubmit="sendFeedbackNotification(event)">
+    <label for="cname">Name</label>
+    <input type="text" id="cname" name="cname" placeholder="Your full name" required>
+    <label for="cemail">Email</label>
+    <input type="email" id="cemail" name="cemail" placeholder="name@example.com" required>
+    <label for="csubject">Subject</label>
+    <input type="text" id="csubject" name="csubject" placeholder="What is your inquiry about?">
+    <label for="cmessage">Message</label>
+    <textarea id="cmessage" name="cmessage" placeholder="Write your message here"></textarea>
+    <button type="submit" class="btn">Send message</button>
+  </form>
+</main>
+
+<script>
+function sendFeedbackNotification(event){
+  event.preventDefault();
+  var name = document.getElementById('cname').value || 'Customer';
+  var email = document.getElementById('cemail').value || 'N/A';
+  var subject = document.getElementById('csubject').value || 'General inquiry';
+  var body = document.getElementById('cmessage').value || '';
+  var message = "New feedback message from Velvet Vogue" +
+    "\nName: " + name +
+    "\nEmail: " + email +
+    "\nSubject: " + subject +
+    "\nMessage: " + body;
+  var ownerNumber = "94755695239";
+  window.open("https://wa.me/" + ownerNumber + "?text=" + encodeURIComponent(message), "_blank");
+  alert('Message sent to the store owner.');
+}
+</script>
+
+<footer class="site-footer">
+  <div class="footer-bottom">
+    <span>&copy; 2026 Velvet Vogue. All rights reserved.</span>
+  </div>
+</footer>
+
+</body>
+</html>

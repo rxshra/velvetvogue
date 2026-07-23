@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Cart | Velvet Vogue</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo">Velvet <span>Vogue</span></div>
+  <nav class="main-nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="shop.html?category=women">Women</a></li>
+      <li><a href="shop.html?category=men">Men</a></li>
+      <li><a href="account.html">Account</a></li>
+    </ul>
+  </nav>
+  <div class="header-right">
+    <a href="account.html">Account</a>
+    <a href="cart.html" class="active">Cart<span class="cart-count">2</span></a>
+  </div>
+</header>
+
+<main>
+  <h1 class="section-title" style="margin-bottom:30px">Your cart</h1>
+
+  <div class="cart-item">
+    <img src="https://images.unsplash.com/photo-1551803091-e20673f15770?w=100&q=80" alt="Tailored wool blazer">
+    <div class="name">Tailored Wool Blazer<br><span class="price">Rs 6,500.00</span></div>
+    <label for="qty1" style="font-size:11px">Qty</label>
+    <input id="qty1" type="number" value="1" min="1" style="width:60px">
+    <button class="btn btn-outline" style="padding:8px 14px;color:var(--text);border-color:var(--border)">Remove</button>
+  </div>
+
+  <div class="cart-item">
+    <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=100&q=80" alt="Relaxed linen shirt">
+    <div class="name">Relaxed Linen Shirt<br><span class="price">Rs 2,900.00</span></div>
+    <label for="qty2" style="font-size:11px">Qty</label>
+    <input id="qty2" type="number" value="1" min="1" style="width:60px">
+    <button class="btn btn-outline" style="padding:8px 14px;color:var(--text);border-color:var(--border)">Remove</button>
+  </div>
+
+  <div class="cart-summary">
+    <span>Subtotal</span>
+    <span>Rs 9,400.00</span>
+  </div>
+
+  <a href="checkout.html" class="btn btn-block" style="max-width:320px">Proceed to checkout</a>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-bottom">
+    <span>&copy; 2026 Velvet Vogue. All rights reserved.</span>
+  </div>
+</footer>
+
+</body>
+</html>

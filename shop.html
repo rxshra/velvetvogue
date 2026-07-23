@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop All | Velvet Vogue</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo">Velvet <span>Vogue</span></div>
+  <nav class="main-nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html" class="active">Shop</a></li>
+      <li><a href="shop.html?category=women">Women</a></li>
+      <li><a href="shop.html?category=men">Men</a></li>
+      <li><a href="account.html">Account</a></li>
+    </ul>
+  </nav>
+  <div class="header-right">
+    <a href="account.html">Account</a>
+    <a href="cart.html">Cart<span class="cart-count">0</span></a>
+  </div>
+</header>
+
+<main>
+  <div class="eyebrow">Shop all</div>
+  <h1 class="section-title" style="margin:10px 0 30px">Every piece, one place</h1>
+
+  <div class="shop-layout">
+    <aside class="filter-panel">
+      <h4>Category</h4>
+      <div class="filter-row"><input type="checkbox" id="fw"><label for="fw" style="text-transform:none;letter-spacing:0;font-weight:400">Women</label></div>
+      <div class="filter-row"><input type="checkbox" id="fm"><label for="fm" style="text-transform:none;letter-spacing:0;font-weight:400">Men</label></div>
+      <div class="filter-row"><input type="checkbox" id="fa"><label for="fa" style="text-transform:none;letter-spacing:0;font-weight:400">Accessories</label></div>
+      <h4>Type</h4>
+      <div class="filter-row"><input type="checkbox" id="tt"><label for="tt" style="text-transform:none;letter-spacing:0;font-weight:400">Tops</label></div>
+      <div class="filter-row"><input type="checkbox" id="tb"><label for="tb" style="text-transform:none;letter-spacing:0;font-weight:400">Bottoms</label></div>
+      <div class="filter-row"><input type="checkbox" id="to"><label for="to" style="text-transform:none;letter-spacing:0;font-weight:400">Outerwear</label></div>
+      <div class="filter-row"><input type="checkbox" id="td"><label for="td" style="text-transform:none;letter-spacing:0;font-weight:400">Dresses</label></div>
+      <h4>Price range</h4>
+      <div class="filter-row"><input type="checkbox" id="p1"><label for="p1" style="text-transform:none;letter-spacing:0;font-weight:400">Under Rs 3,000</label></div>
+      <div class="filter-row"><input type="checkbox" id="p2"><label for="p2" style="text-transform:none;letter-spacing:0;font-weight:400">Rs 3,000 – 6,000</label></div>
+      <div class="filter-row"><input type="checkbox" id="p3"><label for="p3" style="text-transform:none;letter-spacing:0;font-weight:400">Over Rs 6,000</label></div>
+    </aside>
+
+    <div>
+      <div class="shop-toolbar">
+        <span style="color:var(--text-muted);font-size:13px">12 products</span>
+        <select aria-label="Sort products">
+          <option>Sort: Featured</option>
+          <option>Price: Low to High</option>
+          <option>Price: High to Low</option>
+          <option>Newest</option>
+        </select>
+      </div>
+      <div class="grid">
+        <a class="card" href="product.html">
+          <div class="img-wrap"><span class="badge">Women</span><img src="https://images.unsplash.com/photo-1551803091-e20673f15770?w=500&q=80" alt="Tailored wool blazer"></div>
+          <div class="card-body"><h3>Tailored Wool Blazer</h3><p class="price">Rs 6,500.00</p></div>
+        </a>
+        <a class="card" href="product.html">
+          <div class="img-wrap"><span class="badge">Men</span><img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=500&q=80" alt="Relaxed linen shirt"></div>
+          <div class="card-body"><h3>Relaxed Linen Shirt</h3><p class="price">Rs 2,900.00</p></div>
+        </a>
+        <a class="card" href="product.html">
+          <div class="img-wrap"><span class="badge">Women</span><img src="https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=500&q=80" alt="Pleated midi skirt"></div>
+          <div class="card-body"><h3>Pleated Midi Skirt</h3><p class="price">Rs 3,700.00</p></div>
+        </a>
+        <a class="card" href="product.html">
+          <div class="img-wrap"><span class="badge">Men</span><img src="https://images.unsplash.com/photo-1516826957135-700dedea698c?w=500&q=80" alt="Merino wool crewneck sweater"></div>
+          <div class="card-body"><h3>Merino Crewneck</h3><p class="price">Rs 3,250.00</p></div>
+        </a>
+        <a class="card" href="product.html">
+          <div class="img-wrap"><span class="badge">Women</span><img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=500&q=80" alt="Black formal dress"></div>
+          <div class="card-body"><h3>Tailored Slip Dress</h3><p class="price">Rs 5,400.00</p></div>
+        </a>
+        <a class="card" href="product.html">
+          <div class="img-wrap"><span class="badge">Accessories</span><img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=500&q=80" alt="Black canvas tote bag"></div>
+          <div class="card-body"><h3>Canvas Tote Bag</h3><p class="price">Rs 1,800.00</p></div>
+        </a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-bottom">
+    <span>&copy; 2026 Velvet Vogue. All rights reserved.</span>
+  </div>
+</footer>
+
+</body>
+</html>
